@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="menu">
+    <h1>Моя Гра</h1>
+    <div>
+      <label>Рівень (localStorage): </label>
+      <input id="levelInput" type="number" min="1" value="1" style="width:60px" />
+      <button id="saveLevelBtn">Зберегти рівень</button>
+    </div>
+    <div style="margin-top:10px;">
+      <button onclick="startGame()">Почати гру</button>
+      <button onclick="resetStorage()">Скинути збереження</button>
+    </div>
+    <div id="controls">
+      Рух — <b>WASD</b>. Стріляти — Ліва кнопка миші. <br>Мета: збирати монетки, уникати ворога і боса.
+    </div>
+  </div>
+
+  <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
